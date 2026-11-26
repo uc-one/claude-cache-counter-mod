@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Shows when the main conversation's prompt cache expires, with RAG colours, cost estimates and a 2-minute warning",
   "author": { "name": "uc-one" },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": "https://github.com/uc-one/claude-cache-counter-mod",
   "types": "./types/index.d.ts"
 }

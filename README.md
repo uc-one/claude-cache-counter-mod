@@ -37,4 +37,4 @@ Prices are a built-in table of Anthropic first-party API list prices (November 2
 
 ## License
 
-MIT
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
