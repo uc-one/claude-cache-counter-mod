@@ -1,0 +1,5 @@
+{
+  "name": "claude-cache-counter-mod",
+  "owner": { "name": "uc-one" },
+  "plugins": [{ "name": "cache-clock", "source": "./" }]
+}
